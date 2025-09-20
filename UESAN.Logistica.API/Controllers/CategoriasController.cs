@@ -26,7 +26,7 @@ namespace UESAN.Logistica.API.Controllers
         {
             return await _context.Categoria.ToListAsync();
         }
-
+        //XD
         // GET: api/Categorias/5
         [HttpGet("{id}")]
         public async Task<ActionResult<Categoria>> GetCategoria(int id)
